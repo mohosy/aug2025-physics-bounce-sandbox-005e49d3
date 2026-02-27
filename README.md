@@ -12,3 +12,5 @@ Interactive particle simulation with adjustable gravity, drag, and bounce physic
 ## Run
 
 Open `index.html` in a browser.
+
+Review burst seed PR (2026-02-27).
